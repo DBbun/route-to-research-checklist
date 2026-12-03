@@ -38,7 +38,7 @@ Answers are summarized only as themes and totals; nothing that could identify an
 
 ## Status
 
-These are pilot materials, October 2026. The items in the reports are possible barriers seen by one walker. They are not legal compliance findings. Community input is collected through public posts and an anonymous form and is summarized here only as themes. More walks, re-checks and checklist versions are planned through January 2027.
+These are pilot materials, October–November 2026. The items in the reports are possible barriers seen by one walker. They are not legal compliance findings. Community input is collected through public posts and an anonymous form and is summarized here only as themes. More walks, re-checks and checklist versions are planned through January 2027.
 
 ## AI disclosure
 

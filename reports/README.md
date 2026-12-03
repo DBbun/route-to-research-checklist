@@ -25,4 +25,6 @@ Each re-check walk goes back over earlier routes to see what was fixed after the
 
 Pilot reports 1 and 3 are public versions, lightly edited for privacy.
 
+Item-by-item status of every re-checked barrier, with the counting rules: [RECHECK_TALLY.md](RECHECK_TALLY.md).
+
 Each item is a possible barrier seen by one walker. None is a legal compliance finding. Faces and license plates are blurred, or (reports 7 and 8) the figures were chosen so that none appear. In the re-check reports, faces were blurred on the author's computer before any frame was reviewed. Building interiors were noted without recording. Corrections are welcome: uri.kartoun@dbbun.com

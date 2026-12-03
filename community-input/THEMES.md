@@ -2,7 +2,7 @@
 
 The checklist was shared in October 2026 with online communities of people with disabilities and chronic illnesses, along with an anonymous feedback form. This page lists the themes in my own words. It has no names, quotes or group names. The people who commented are sources of information, not partners in the project.
 
-Last updated: 2026-11-03. Form responses so far: 12 (9 of the 12 had missed, cancelled or turned down an appointment or a study because getting there was too hard; 7 of them a research study). Version 3 of the checklist (two pages: the route, and the visit) answers most of the themes below.
+Themes last updated: 2026-11-03, when the form had 12 responses. The survey closed its pilot round with 34 responses; current counts are in [`survey-results/`](../survey-results/). Version 3 of the checklist (two pages: the route, and the visit) answers most of the themes below.
 
 ## Themes raised
 

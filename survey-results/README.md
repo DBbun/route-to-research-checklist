@@ -37,7 +37,7 @@ Respondents were told: "Your answers are anonymous and will only be reported in 
 ## Who answered (and who didn't)
 
 - 34 people, October 27 to November 26, 2026. Most found the survey through disability-related Facebook groups and neighborhood email lists; most live in Massachusetts.
-- 18 of 23 described themselves as having a disability. Others were caregivers, family members, or people working in healthcare or research.
+- 25 of 34 described themselves as having a disability (fewer than 5 ticked "I don't have a disability"). Others were caregivers, family members, or people working in healthcare or research.
 - **This is a small, self-selected group, not a random sample.** The counts show what this group reported. They are not estimates for all people with disabilities. Use them to generate questions and design larger studies, not as a measure of how common something is.
 - People who are too sick or tired to fill in an online form, people without internet access, and people who need another language or format are likely under-represented. One screen-reader user reported that the form showed a blank screen inside the Facebook app.
 - A separate easy-read version of the survey had 1 response at the time of this release. It is not included, because a single response can't be summarized without identifying it.
