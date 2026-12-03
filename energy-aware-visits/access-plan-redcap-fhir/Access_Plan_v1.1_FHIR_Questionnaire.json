@@ -1,0 +1,544 @@
+{
+  "resourceType": "Questionnaire",
+  "id": "research-visit-access-plan",
+  "url": "https://dbbun.com/fhir/Questionnaire/research-visit-access-plan",
+  "version": "1.1",
+  "name": "ResearchVisitAccessPlan",
+  "title": "Research Visit Access Plan",
+  "status": "draft",
+  "experimental": true,
+  "subjectType": [
+    "Patient"
+  ],
+  "date": "2026-12-02",
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Research Visit Access Plan, v1.1</b> (DBbun LLC, CC BY 4.0).</p><p>Research Visit Access Plan, v1.1. Filled in together with the participant at enrollment, kept with the study file, and read by staff before every contact. The participant can change it at any time. Only record what the participant chooses to share; no diagnosis or medical details are needed. Every question is optional.</p><p>Sections: Contact, Time, Length, Remote, Travel, Route, Reading, Rest, Environment, Companion, Tests, After, Weather, Changes, Results, Other, Agreement.</p></div>"
+  },
+  "publisher": "DBbun LLC",
+  "contact": [
+    {
+      "name": "DBbun LLC",
+      "telecom": [
+        {
+          "system": "email",
+          "value": "uri.kartoun@dbbun.com"
+        }
+      ]
+    }
+  ],
+  "description": "Research Visit Access Plan, v1.1. Filled in together with the participant at enrollment, kept with the study file, and read by staff before every contact. The participant can change it at any time. Only record what the participant chooses to share; no diagnosis or medical details are needed. Every question is optional. Staff: plan the visit from this page. If something here can't be offered, tell the participant before the visit, not on the day. AI disclosure: converted from the one-page template with Claude (model claude-opus-5-5, Anthropic) and reviewed by the author. Not reviewed or endorsed by NIH. DBbun LLC. License: CC BY 4.0.",
+  "purpose": "Record what a research participant needs to take part (contact, timing, travel, route, rest, reading, recovery after tests), so study staff can plan each visit. Companion to the Energy-Aware Research Visits protocol.",
+  "copyright": "CC BY 4.0, DBbun LLC",
+  "item": [
+    {
+      "linkId": "intro",
+      "type": "display",
+      "text": "Research Visit Access Plan, v1.1. Filled in together with the participant at enrollment, kept with the study file, and read by staff before every contact. The participant can change it at any time. Only record what the participant chooses to share; no diagnosis or medical details are needed. Every question is optional."
+    },
+    {
+      "linkId": "contact",
+      "type": "group",
+      "text": "Contact",
+      "item": [
+        {
+          "linkId": "contact_method",
+          "text": "How do you prefer to be contacted?",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueString": "Phone"
+            },
+            {
+              "valueString": "Text message"
+            },
+            {
+              "valueString": "Email"
+            },
+            {
+              "valueString": "Mail"
+            }
+          ],
+          "repeats": true,
+          "required": false
+        },
+        {
+          "linkId": "contact_others",
+          "text": "Who else may we contact, if anyone?",
+          "type": "text",
+          "required": false
+        }
+      ]
+    },
+    {
+      "linkId": "time",
+      "type": "group",
+      "text": "Time",
+      "item": [
+        {
+          "linkId": "time_best",
+          "text": "Best days and times for visits or calls.",
+          "type": "text",
+          "required": false
+        },
+        {
+          "linkId": "time_avoid",
+          "text": "Times to avoid, such as dialysis or other treatment days, and how long you usually need to recover after them.",
+          "type": "text",
+          "required": false
+        }
+      ]
+    },
+    {
+      "linkId": "length",
+      "type": "group",
+      "text": "Length",
+      "item": [
+        {
+          "linkId": "length_max",
+          "text": "Longest visit or call that works for you, including travel.",
+          "type": "text",
+          "required": false
+        },
+        {
+          "linkId": "length_stop",
+          "text": "When should we stop?",
+          "type": "text",
+          "required": false
+        }
+      ]
+    },
+    {
+      "linkId": "remote",
+      "type": "group",
+      "text": "Remote",
+      "item": [
+        {
+          "linkId": "remote_steps",
+          "text": "Which steps would you like to do from home?",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueString": "Forms"
+            },
+            {
+              "valueString": "Interviews"
+            },
+            {
+              "valueString": "Check-ins"
+            },
+            {
+              "valueString": "Sample collection"
+            }
+          ],
+          "repeats": true,
+          "required": false
+        },
+        {
+          "linkId": "remote_mode",
+          "text": "Phone or video?",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueString": "Phone"
+            },
+            {
+              "valueString": "Video"
+            }
+          ],
+          "repeats": true,
+          "required": false
+        }
+      ]
+    },
+    {
+      "linkId": "travel",
+      "type": "group",
+      "text": "Travel",
+      "item": [
+        {
+          "linkId": "travel_how",
+          "text": "How will you get here?",
+          "type": "text",
+          "required": false
+        },
+        {
+          "linkId": "travel_ride",
+          "text": "Should we arrange a ride?",
+          "type": "boolean",
+          "required": false
+        },
+        {
+          "linkId": "travel_dropoff",
+          "text": "Is the drop-off point close enough to the door?",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueString": "Yes"
+            },
+            {
+              "valueString": "No"
+            },
+            {
+              "valueString": "Not sure"
+            }
+          ],
+          "required": false
+        },
+        {
+          "linkId": "travel_prepay",
+          "text": "Payment needed up front?",
+          "type": "boolean",
+          "required": false
+        }
+      ]
+    },
+    {
+      "linkId": "route",
+      "type": "group",
+      "text": "Route",
+      "item": [
+        {
+          "linkId": "route_hard",
+          "text": "Anything on the route that is hard for you?",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueString": "Distance"
+            },
+            {
+              "valueString": "Slopes"
+            },
+            {
+              "valueString": "Stairs"
+            },
+            {
+              "valueString": "Heavy doors"
+            },
+            {
+              "valueString": "Standing"
+            },
+            {
+              "valueString": "Waiting"
+            },
+            {
+              "valueString": "Crowds"
+            },
+            {
+              "valueString": "Noise"
+            }
+          ],
+          "repeats": true,
+          "required": false
+        },
+        {
+          "linkId": "route_limits",
+          "text": "How far can you walk, and how long can you stand, before you need a seat?",
+          "type": "text",
+          "required": false
+        },
+        {
+          "linkId": "route_printed",
+          "text": "Would a printed route help?",
+          "type": "boolean",
+          "required": false
+        }
+      ]
+    },
+    {
+      "linkId": "reading",
+      "type": "group",
+      "text": "Reading",
+      "item": [
+        {
+          "linkId": "reading_format",
+          "text": "Would you like instructions as pictures, audio, or short step-by-step text reminders?",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueString": "Pictures"
+            },
+            {
+              "valueString": "Audio"
+            },
+            {
+              "valueString": "Short step-by-step text reminders"
+            }
+          ],
+          "repeats": true,
+          "required": false
+        },
+        {
+          "linkId": "reading_when",
+          "text": "When should reminders come?",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueString": "The day before"
+            },
+            {
+              "valueString": "An hour before"
+            }
+          ],
+          "repeats": true,
+          "required": false
+        }
+      ]
+    },
+    {
+      "linkId": "rest",
+      "type": "group",
+      "text": "Rest",
+      "item": [
+        {
+          "linkId": "rest_lie_down",
+          "text": "Do you need a place to lie down? Before, during or after?",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueString": "Before"
+            },
+            {
+              "valueString": "During"
+            },
+            {
+              "valueString": "After"
+            }
+          ],
+          "repeats": true,
+          "required": false
+        },
+        {
+          "linkId": "rest_breaks",
+          "text": "How often do you need breaks?",
+          "type": "text",
+          "required": false
+        }
+      ]
+    },
+    {
+      "linkId": "environment",
+      "type": "group",
+      "text": "Environment",
+      "item": [
+        {
+          "linkId": "env_adjust",
+          "text": "Light, noise, smells, temperature: anything to adjust?",
+          "type": "text",
+          "required": false
+        },
+        {
+          "linkId": "env_masks",
+          "text": "Masks for staff?",
+          "type": "boolean",
+          "required": false
+        }
+      ]
+    },
+    {
+      "linkId": "companion",
+      "type": "group",
+      "text": "Companion",
+      "item": [
+        {
+          "linkId": "companion_coming",
+          "text": "Will a caregiver or companion come?",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueString": "Yes"
+            },
+            {
+              "valueString": "No"
+            },
+            {
+              "valueString": "Not sure"
+            }
+          ],
+          "required": false
+        },
+        {
+          "linkId": "companion_plan",
+          "text": "What should we plan for them?",
+          "type": "text",
+          "enableWhen": [
+            {
+              "question": "companion_coming",
+              "operator": "=",
+              "answerString": "Yes"
+            }
+          ],
+          "required": false
+        }
+      ]
+    },
+    {
+      "linkId": "tests",
+      "type": "group",
+      "text": "Tests",
+      "item": [
+        {
+          "linkId": "tests_recovery",
+          "text": "For any exercise, standing or long thinking tasks: what recovery plan do you need?",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueString": "Rest"
+            },
+            {
+              "valueString": "Ride home"
+            },
+            {
+              "valueString": "A lighter alternative"
+            },
+            {
+              "valueString": "Skipping it"
+            }
+          ],
+          "repeats": true,
+          "required": false
+        },
+        {
+          "linkId": "tests_notes",
+          "text": "Anything else about tests?",
+          "type": "text",
+          "required": false
+        }
+      ]
+    },
+    {
+      "linkId": "after",
+      "type": "group",
+      "text": "After",
+      "item": [
+        {
+          "linkId": "after_checkin",
+          "text": "When should we check in after a visit?",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueString": "A day later"
+            },
+            {
+              "valueString": "Two days later"
+            }
+          ],
+          "repeats": true,
+          "required": false
+        },
+        {
+          "linkId": "after_crash",
+          "text": "How do you want to report a crash?",
+          "type": "text",
+          "required": false
+        }
+      ]
+    },
+    {
+      "linkId": "weather",
+      "type": "group",
+      "text": "Weather",
+      "item": [
+        {
+          "linkId": "weather_options",
+          "text": "On cold, windy, icy or hot days, would you like a ride, a later time or a remote visit instead?",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueString": "A ride"
+            },
+            {
+              "valueString": "A later time"
+            },
+            {
+              "valueString": "A remote visit"
+            }
+          ],
+          "repeats": true,
+          "required": false
+        }
+      ]
+    },
+    {
+      "linkId": "changes",
+      "type": "group",
+      "text": "Changes",
+      "item": [
+        {
+          "linkId": "changes_info",
+          "text": "Changing or cancelling a visit is fine, with no penalty. If you are running late, we keep the visit and shorten it.",
+          "type": "display"
+        },
+        {
+          "linkId": "changes_how",
+          "text": "How should you let us know?",
+          "type": "text",
+          "required": false
+        }
+      ]
+    },
+    {
+      "linkId": "results",
+      "type": "group",
+      "text": "Results",
+      "item": [
+        {
+          "linkId": "results_want",
+          "text": "Would you like your results?",
+          "type": "boolean",
+          "required": false
+        },
+        {
+          "linkId": "results_doctor",
+          "text": "Sent to your doctor too?",
+          "type": "boolean",
+          "enableWhen": [
+            {
+              "question": "results_want",
+              "operator": "=",
+              "answerBoolean": true
+            }
+          ],
+          "required": false
+        }
+      ]
+    },
+    {
+      "linkId": "other",
+      "type": "group",
+      "text": "Other",
+      "item": [
+        {
+          "linkId": "other_notes",
+          "text": "Anything else that would make taking part possible for you?",
+          "type": "text",
+          "required": false
+        }
+      ]
+    },
+    {
+      "linkId": "agreement",
+      "type": "group",
+      "text": "Agreement",
+      "item": [
+        {
+          "linkId": "agreed_date",
+          "text": "Agreed on (date)",
+          "type": "date",
+          "required": false
+        },
+        {
+          "linkId": "next_review_date",
+          "text": "Next review (date)",
+          "type": "date",
+          "required": false
+        },
+        {
+          "linkId": "staff_note",
+          "text": "Staff: plan the visit from this page. If something here can't be offered, tell the participant before the visit, not on the day.",
+          "type": "display"
+        }
+      ]
+    }
+  ]
+}
