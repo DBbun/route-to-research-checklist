@@ -1,5 +1,7 @@
 # Participant-burden screen of registered studies (ClinicalTrials.gov)
 
+> **Moved (2026-12-03):** this folder now lives in its own repository, https://github.com/DBbun/energy-aware-research-visits. Updates happen there; the copy here is kept as of v1.1 (2026-12-02) and will not be updated.
+
 What registered studies ask of participants whose energy is limited: steps done from home, exercise or walking tests, exclusions by physical function, and rest breaks or flexible rescheduling. Public data only (ClinicalTrials.gov API v2). Part of the "Energy-Aware Research Visits" entry; independent work by DBbun LLC, not funded or endorsed by NIH.
 
 ## Files

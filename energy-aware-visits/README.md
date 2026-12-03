@@ -1,5 +1,7 @@
 # Energy-Aware Research Visits
 
+> **Moved (2026-12-03):** this folder now lives in its own repository, https://github.com/DBbun/energy-aware-research-visits. Updates happen there; the copy here is kept as of v1.1 (2026-12-02) and will not be updated.
+
 Free tools for study teams, so that people whose energy is the main limit (ME/CFS, Long COVID, persistent symptoms after Lyme, lung and heart disease, cancer fatigue, multiple sclerosis, dialysis and others) can take part in clinical research. Drafts for comment; each file is a tagged PDF with a Word version. Independent work by DBbun LLC, entered in an NIH challenge; not funded or endorsed by NIH. License: CC BY 4.0.
 
 | File | What it is |
