@@ -11,7 +11,7 @@ Archived on Zenodo: https://doi.org/10.5281/zenodo.24514955 (this DOI always poi
 
 | Folder | Contents |
 |---|---|
-| [`checklist/`](checklist/) | The checklist, every version, with alt text. Latest: v3, two pages (the route; the visit) |
+| [`checklist/`](checklist/) | The checklist, every version, with alt text. Latest: v3.1, three pages (the route; the visit; a one-page guide for study teams) |
 | [`survey/`](survey/) | Trip Experience Survey: the anonymous survey questions as a template study teams can copy (PDF and Markdown) |
 | [`survey-results/`](survey-results/) | Trip Experience Survey results as summary counts only (34 respondents, version 1.2), with a codebook; how to cite them is in [`CITATION.cff`](CITATION.cff) |
 | [`method/`](method/) | How to do a narrated route walk and turn it into a report |
@@ -19,12 +19,12 @@ Archived on Zenodo: https://doi.org/10.5281/zenodo.24514955 (this DOI always poi
 | [`case-notes/`](case-notes/) | Short first-person notes on single barriers, for example [a crack on a shared path](case-notes/esplanade-crack-2026.md) |
 | [`community-input/`](community-input/) | What people with disabilities said about the checklist, and what changed as a result (themes only, no names) |
 | [`energy-aware-visits/`](energy-aware-visits/) | Tools for study visits when energy is the main limit: a visit protocol, a one-page access plan, the energy cost of routes to three Boston hospitals, and an example arrival guide (a separate NIH challenge entry; now maintained at https://github.com/DBbun/energy-aware-research-visits, copy here kept as of v1.1) |
-| [`participant-burden-screen/`](participant-burden-screen/) | Code and results: what registered ClinicalTrials.gov studies ask of participants (steps from home, exercise tests, rest breaks), with hand-checked samples (now maintained in the Energy-Aware Research Visits repository) |
+| [`participant-burden-screen/`](participant-burden-screen/) | Code and results: what registered ClinicalTrials.gov studies ask of participants (steps from home, exercise tests, rest breaks), with samples read in full (now maintained in the Energy-Aware Research Visits repository) |
 | [`CHANGELOG.md`](CHANGELOG.md) | Checklist versions and what changed |
 
 ## How to use it
 
-1. Print or open the latest checklist: [page 1, the route](checklist/Route_Checklist_v3_2026-11-02_page1.png) and [page 2, the visit](checklist/Route_Checklist_v3_2026-11-02_page2.png). For screen readers, use the [accessible PDF](checklist/Route_Checklist_v3_2026-11-02_accessible.pdf) (both pages, tagged).
+1. Print or open the latest checklist: [page 1, the route](checklist/Route_Checklist_v3.1_2026-12-03_page1.png), [page 2, the visit](checklist/Route_Checklist_v3.1_2026-12-03_page2.png) and [page 3, the study team guide](checklist/Route_Checklist_v3.1_2026-12-03_page3.png). For screen readers, use the [accessible PDF](checklist/Route_Checklist_v3.1_2026-12-03_accessible.pdf) (all three pages, tagged). Where an item fails, write the workaround and who arranges it in the last column. Earlier versions stay in [`checklist/`](checklist/).
 2. Walk, or ask someone to walk, the route from the nearest transit stop to your study's front desk, following the [method](method/METHOD.md).
 3. Share the list of barriers with the site, the city and the transit agency. Check back later to see whether they were fixed.
 

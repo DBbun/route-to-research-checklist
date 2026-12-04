@@ -16,5 +16,26 @@ Two pages instead of one. Most changes came from comments and form responses fro
 ## v1 (2026-10-26)
 - First public version: 9 areas (transit stop, distance and rest, surface, crossings, drop-off, entrance, inside, senses, the day itself), built from the first pilot walks.
 
-## Planned: v3.1 (December 2026)
-Changes from reviewers with lived experience and from the December re-check walks.
+## v3.1 (2026-12-03)
+Three pages: the route, the visit, and a new one-page Study Team Guide. Sources by code (survey answers R…, comments and emails by group code, walk and re-check reports); no names.
+- **Both checklist pages:** a new column, "If not: workaround, and who arranges it", so a failed check turns into an action (an outside review of the entry).
+- **Page 1, the route:**
+  - **Surface and slope:** a clear path about 4 ft (48 in) wide, with places to pass, and nothing in the way (cars, bins, cones, poles, post stubs, trees, signs). This was the main gap when v3 was scored against 97 barriers found after it was written; the width follows the federal rule for sidewalks (PROWAG, 2023), rounded. Also bikes and scooters on the sidewalk (DS-3, DS-18, DS-19).
+  - **Signs:** access notices easy to read; whether a map app leads to the accessible entrance (Somerville flyer; FU-3).
+  - **Crossings:** a safe place to wait, protected from turning or fast cars; nothing narrowing the curb ramp or crosswalk (Davis walks; DSNC-3).
+  - **Drop-off and parking:** accessible parking near the door or elevator, covered; how many marked spaces and how far (R23, R25, R28; DS-17, DS-22; Porter walk).
+  - **Entrance:** an intercom or buzzer that shows a light or text, not only sound (2010 ADA Standards for Accessible Design, 230.1 and 708.2).
+  - **Inside:** elevator and restroom first; room for a wheelchair or service dog where people wait; visit rooms big enough to turn a wheelchair, with room for a companion (R26; MECFS-1; R32).
+  - **Senses:** lights that can be dimmed (MECFS-1; LC-C2).
+- **Page 2, the visit:**
+  - **Directions:** a map pin that works and a note for the driver (FU-3).
+  - **Timing:** several time blocks, including outside rush hour; short trips and waits for people on portable oxygen (R18; R28).
+  - **Ride:** book early; if the ride is late or cancels, keep the appointment or switch to remote, with no penalty (R18; form responses 5–7).
+  - **Cost:** recovery days before and after the visit (MECFS-1).
+  - **Companion:** offer to meet the participant at the door the first time (form responses 8–12).
+  - **Communication:** say in the invitation how to ask for access; forms that work with screen readers, tested (Somerville flyer; FB-ER-1).
+  - **Rest:** even a few steps to a restroom can be too far on a bad day; offer a private alternative without the person having to ask (walker's own experience).
+  - **Fewer trips:** bring the study to the person (home testing kits, video visits); for in-person tests, an exam or X-ray table that lowers, a scale for wheelchair users, and help getting on and off offered, not assumed (MECFS-1; BD0909a-P1; walker's own experience; an outside review of the entry).
+- **Page 3, Study Team Guide (new):** a written access plan every staff member sees; written confirmation; what to bring; masks on request; another way to complete every form; short visits with breaks; how to reach the team; asking how the trip went (BD0909a-P1; form responses 8–12).
+- **Not added:** names shown on a screen, not only called aloud, and visual alarms. Proposed to a Deaf and hard of hearing organization; no answer yet.
+- **Plain language kept:** no abbreviations (sign language interpreter, not ASL; a device, letter board or pictures, not AAC).
