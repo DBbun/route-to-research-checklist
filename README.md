@@ -1,6 +1,10 @@
 # Route to Research: an accessibility checklist for getting to clinical research sites
 
+**Latest checklist: v3.1, three pages. [Accessible PDF (tagged for screen readers)](checklist/Route_Checklist_v3.1_2026-12-03_accessible.pdf).** Older versions in the checklist folder are kept only so that earlier links still work.
+
 Can people with disabilities actually get to the place where a clinical study happens? This project looks at the whole trip: from the transit stop or drop-off, along the sidewalks and crossings, through the entrance, to the front desk.
+
+A research visit here means a visit to take part in a research study, such as a clinical trial, usually at a hospital or research clinic: screening, tests and follow-up visits. Most of the route is the same as for a regular doctor's appointment.
 
 It is an independent project by Uri Kartoun, PhD (DBbun LLC, Cambridge, MA). It is being entered in the NIH **Advancing the Inclusion of People with Disabilities in Clinical Research Challenge**. It is not funded by NIH or any other federal source.
 
@@ -50,7 +54,7 @@ Walk videos, audio and app screenshots are never published. They are kept only o
 
 ## License
 
-- Documents, checklist and images: [CC BY 4.0](LICENSE). You may reuse and adapt them with credit.
+- Documents, checklist and images: [CC BY 4.0](LICENSE). Free to use, copy, adapt and share, including commercially, with credit. (This is a license for documents; open source licenses are for software.)
 - Suggested credit: "Route to Research checklist, Uri Kartoun / DBbun LLC, https://github.com/DBbun/route-to-research-checklist"
 
 ## Contact
