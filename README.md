@@ -16,6 +16,7 @@ Archived on Zenodo: https://doi.org/10.5281/zenodo.24514955 (this DOI always poi
 | Folder | Contents |
 |---|---|
 | [`checklist/`](checklist/) | The checklist, every version, with alt text. Latest: v3.1, three pages (the route; the visit; a one-page guide for study teams) |
+| [`ideas-elsewhere/`](ideas-elsewhere/) | Ideas in use elsewhere: 14 route and arrival features from other cities and agencies that a research site can ask for, each checked on its official source ([accessible PDF](ideas-elsewhere/Ideas_In_Use_Elsewhere.pdf), [text](ideas-elsewhere/Ideas_In_Use_Elsewhere.md)) |
 | [`survey/`](survey/) | Trip Experience Survey: the anonymous survey questions as a template study teams can copy (PDF and Markdown) |
 | [`survey-results/`](survey-results/) | Trip Experience Survey results as summary counts only (34 respondents, version 1.2), with a codebook; how to cite them is in [`CITATION.cff`](CITATION.cff) |
 | [`method/`](method/) | How to do a narrated route walk and turn it into a report |

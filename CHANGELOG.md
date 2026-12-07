@@ -39,3 +39,6 @@ Three pages: the route, the visit, and a new one-page Study Team Guide. Sources 
 - **Page 3, Study Team Guide (new):** a written access plan every staff member sees; written confirmation; what to bring; masks on request; another way to complete every form; short visits with breaks; how to reach the team; asking how the trip went (BD0909a-P1; form responses 8–12).
 - **Not added:** names shown on a screen, not only called aloud, and visual alarms. Proposed to a Deaf and hard of hearing organization; no answer yet.
 - **Plain language kept:** no abbreviations (sign language interpreter, not ASL; a device, letter board or pictures, not AAC).
+
+## Ideas in use elsewhere, annex v1.0 (2026-12-07)
+New companion to checklist v3.1 in [`ideas-elsewhere/`](ideas-elsewhere/): 14 route and arrival features already in use in other places (crossings, rest, snow, help on the trip, finding the door, the entrance), each mapped to a checklist item, with 25 sources checked on the official pages. No change to the checklist itself. Accessibility: the PDF passes PAC 2026 (PDF/UA, WCAG and Quality).
