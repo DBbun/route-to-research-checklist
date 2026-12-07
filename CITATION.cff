@@ -16,8 +16,8 @@ authors:
 repository-code: "https://github.com/DBbun/route-to-research-checklist"
 url: "https://github.com/DBbun/route-to-research-checklist"
 license: CC-BY-4.0
-version: "1.2.0"
-date-released: "2026-12-04"
+version: "1.3.0"
+date-released: "2026-12-07"
 doi: 10.5281/zenodo.24514955
 keywords:
   - disability
@@ -29,5 +29,6 @@ keywords:
 abstract: >-
   A route accessibility checklist for clinical research sites, pilot walk reports from
   Boston, Cambridge and Somerville (Massachusetts), and summary counts from an anonymous
-  survey on getting to medical appointments and research visits. Survey data are real
+  survey on getting to medical appointments and research visits, and an annex of
+  route and arrival features in use elsewhere, each checked on its official source. Survey data are real
   responses published only as one-way summary counts; they are not synthetic.
