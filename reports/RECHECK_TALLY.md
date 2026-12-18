@@ -30,6 +30,19 @@ Small numbers; the groups are not comparable in size or difficulty. What the pat
 - **The cheapest fixes were not made where no one is clearly responsible**: a missing screw, a sign behind a pipe and a sign for a push button that isn't there are all minutes of work, yet still unfixed four weeks after the report went to the hospitals.
 - **Station items were not fixed within a month**, though one escalator was under repair.
 
+## Update after the re-checks: Davis station elevator message (December 2026)
+
+The tally above is frozen as of the November re-checks. One transit item has changed since:
+
+- **No sign to the elevator at the Holland St entrance (R1 F12): now shown on the station screens.** On October 25, 2026, I asked the transit agency to tell riders at the Holland St entrance that the station's only elevator is at the College Ave entrance. On November 2 its accessibility department replied in writing that the screens team was working on it. On December 17, the screens inside the Holland St entrance showed "For elevator access, go to the College Ave entrance", with a wheelchair symbol, an address to enter in a map app and a QR code, next to a "Press for audio" button. The message was on screen at 5:51 pm and again at 7:14 pm that day, and again on December 18; it stays on screen and does not rotate.
+- **Printed sign:** none at either entrance (checked December 18, 2026).
+- Still not fixed at Davis: no push-button door opener at the Holland St entrance (R1 F11).
+- As elsewhere in this tally, this is "fixed after the report was sent", not proof that the report caused it.
+
+![Two screens on a brick wall inside the Holland St entrance of Davis station. The left screen shows a Red Line map. The right screen shows line status and, below it, a wheelchair symbol, an entrance-arrow symbol and the text "For elevator access, go to the College Ave entrance", with a QR code. A Press for audio button is to the right of the screens.](updates/Davis_Holland_St_screen_2026-12-17.jpg)
+
+*Davis station, Holland St entrance, December 17, 2026, 5:51 pm. No people in the photo; photo data (including location) removed.*
+
 ## Behavior items (seen again or not)
 
 | Item | Result |
