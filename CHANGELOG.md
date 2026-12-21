@@ -42,3 +42,6 @@ Three pages: the route, the visit, and a new one-page Study Team Guide. Sources 
 
 ## Release 1.3.0 (2026-12-07): ideas in use elsewhere, annex v1.0
 New companion to checklist v3.1 in [`ideas-elsewhere/`](ideas-elsewhere/): 14 route and arrival features already in use in other places (crossings, rest, snow, help on the trip, finding the door, the entrance), each mapped to a checklist item, with 25 sources checked on the official pages. No change to the checklist itself. Accessibility: the PDF passes PAC 2026 (PDF/UA, WCAG and Quality).
+
+## Release 1.3.1 (2026-12-21): Davis station follow-up in the re-check tally
+[`reports/RECHECK_TALLY.md`](reports/RECHECK_TALLY.md), section "Update after the re-checks: Davis station elevator message": the elevator message at the Holland St entrance, first seen on the station screens on December 17, 2026, was checked again on December 20. The QR code opens a map pinned at the College Ave entrance; the "Press for audio" button (braille on its sign) plays an announcement that ends with the elevator message, in English only. Limits raised in public discussion are recorded (a screen reaches only riders who can see it; a blind rider must first find the button; no other languages). New photo in `reports/updates/`, no people, photo data removed. No change to the checklist or the November tally numbers.
