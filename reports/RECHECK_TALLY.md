@@ -35,6 +35,8 @@ Small numbers; the groups are not comparable in size or difficulty. What the pat
 The tally above is frozen as of the November re-checks. One transit item has changed since:
 
 - **No sign to the elevator at the Holland St entrance (R1 F12): now shown on the station screens.** On October 25, 2026, I asked the transit agency to tell riders at the Holland St entrance that the station's only elevator is at the College Ave entrance. On November 2 its accessibility department replied in writing that the screens team was working on it. On December 17, the screens inside the Holland St entrance showed "For elevator access, go to the College Ave entrance", with a wheelchair symbol, an address to enter in a map app and a QR code, next to a "Press for audio" button. The message was on screen at 5:51 pm and again at 7:14 pm that day, and again on December 18; it stays on screen and does not rotate.
+- **Checked again on December 20, 2026 (2:59 pm):** the message was still on screen (fourth day in a row). The QR code opens a map app pinned at the College Ave entrance, a 2-minute walk away. The "Press for audio" button next to the screens has braille on its sign; pressing it plays the station's announcement, which ends with "Elevator status. For elevator access, go to the College Avenue entrance." The elevator line comes after the status of every subway line, about 40 seconds in, and is in English only.
+- **Limits raised by others:** in a public discussion of this change, a disability advocate pointed out that a screen reaches only riders who can see it, that a blind rider must first know the audio button exists and find it, and that the message is not offered in other languages.
 - **Printed sign:** none at either entrance (checked December 18, 2026).
 - Still not fixed at Davis: no push-button door opener at the Holland St entrance (R1 F11).
 - As elsewhere in this tally, this is "fixed after the report was sent", not proof that the report caused it.
@@ -42,6 +44,10 @@ The tally above is frozen as of the November re-checks. One transit item has cha
 ![Two screens on a brick wall inside the Holland St entrance of Davis station. The left screen shows a Red Line map. The right screen shows line status and, below it, a wheelchair symbol, an entrance-arrow symbol and the text "For elevator access, go to the College Ave entrance", with a QR code. A Press for audio button is to the right of the screens.](updates/Davis_Holland_St_screen_2026-12-17.jpg)
 
 *Davis station, Holland St entrance, December 17, 2026, 5:51 pm. No people in the photo; photo data (including location) removed.*
+
+![Close-up of the right screen inside the Holland St entrance of Davis station: subway status for four lines, then a wheelchair symbol, an entrance-arrow symbol and the text "For elevator access, go to the College Ave entrance", with "Use 11 College Ave in your mapping app of choice" and a QR code. To the right, a white "Press for audio" sign with braille and a yellow push button.](updates/Davis_Holland_St_screen_and_audio_button_2026-12-20.jpg)
+
+*Davis station, Holland St entrance, December 20, 2026, 2:59 pm. No people in the photo; photo data (including location) removed.*
 
 ## Behavior items (seen again or not)
 
