@@ -1,5 +1,7 @@
 # Hand-check of the keyword screen (2026-11-12)
 
+**Correction (January 1, 2027):** an AI model (Claude, claude-opus-5-5) read and coded these records. Where this file says "hand-check", "hand-read" or "by hand", it means that the AI model read the full record; no person coded the records. The results are unchanged.
+
 Source: ClinicalTrials.gov API v2, public records, pulled 2026-11-12. 831 studies on ME/CFS, Long COVID or Lyme, started 2020 or later (or open with no start date). Every check below was done by reading the full public record (summary, detailed description, arms, outcomes, eligibility). Coded files: `out/hand_check_sample_CODED.csv` (sample 1) and `out/hand_check_sample_2_CODED.csv` (sample 2).
 
 ## Method
@@ -50,4 +52,4 @@ Sample 1 against the v1 patterns, for the record: remote 19/28 (9 missed), exert
 ## Wording for the entry (draft)
 "In a keyword screen of 831 registered ME/CFS, Long COVID and Lyme studies, checked by hand on 58 randomly chosen records, about half required every step in person, and about 1 in 10 clearly allowed full participation from home. About a quarter included an exercise or standing test, and a few excluded people who cannot walk. None of the hand-read records described flexible rescheduling or rest breaks."
 
-Limits to state: registry records are short and may leave out remote options that the full protocol includes; one reader coded both samples (no second reader); the samples are small (58 studies).
+Limits to state: registry records are short and may leave out remote options that the full protocol includes; an AI model (Claude, claude-opus-5-5) coded both samples, with no person and no second reader; the samples are small (58 studies).

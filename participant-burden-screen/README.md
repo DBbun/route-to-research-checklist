@@ -27,6 +27,6 @@ Results change as ClinicalTrials.gov is updated; each run writes its pull date t
 - Use the hand-checked figures, not raw keyword percentages, where they differ (see the two results files). The "must attend" and functional-exclusion flags are not reliable enough to report as percentages.
 
 ## AI disclosure
-Code, patterns and write-ups drafted with Claude (claude-opus-5-5, Anthropic) and reviewed by the author. The second hand-check was coded by a separate Claude (claude-opus-5-5) agent reading the full records without seeing the keyword flags.
+Code, patterns and write-ups drafted with Claude (claude-opus-5-5, Anthropic) and reviewed by the author. Claude (claude-opus-5-5) also read and coded the first two samples (the "hand-read" records); no person coded them. The second hand-check was coded by a separate Claude (claude-opus-5-5) agent reading the full records without seeing the keyword flags.
 
 License: CC BY 4.0 (text and data); code may also be reused under the same terms.
