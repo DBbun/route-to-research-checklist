@@ -49,6 +49,28 @@ The tally above is frozen as of the November re-checks. One transit item has cha
 
 *Davis station, Holland St entrance, December 20, 2026, 2:59 pm. No people in the photo; photo data (including location) removed.*
 
+## Update after the re-checks: the MGH area again (December 31, 2026)
+
+The November tally above stays frozen. On December 31, 2026, I walked part of the same route again, from Charles/MGH station to the MGH Main Entrance and back past Mass Eye and Ear, and compared the video with November 23.
+
+| Item | First reported | December 31 |
+|---|---|---|
+| Broken bricks around a utility lid, Cambridge St (R3 item 3) | October 8, to the hospital | **Not fixed** after 12 weeks. The lid is marked "DCR LIGHTING", so the hospital may not be the one that can fix it |
+| Torn warning strip at a crossing next to Mass Eye and Ear, and no strip at the next curb (R3 D3) | November 23, to the hospital | **Not fixed** after 38 days |
+| Elevator at Charles River Plaza no longer reaches the Simches research building (R3 B7) | November 23, to the hospital | **Not changed**: same sign |
+| Construction walkway on Cambridge St (R3 item 5) | October 8, to the hospital | **Not changed**: still narrow |
+| Temporary path on the Blossom St side | Not reported | **Better**: concrete blocks now separate walkers from traffic, where there were plastic posts |
+
+**New: which door does this button open?** Outside the MGH Main Entrance, I saw a visitor need help twice with the automatic doors: first with a button, then after waving at the sensor for doors already passed. One pair of doors says "Activate switch to operate" but has no switch on the outside. A good example is close by: at 165 Cambridge St, a "Touchless wave door" sign sits right beside the door it opens.
+
+**Lesson:** find out who owns the problem before reporting it, and go back to check. A report sent to the wrong owner can wait a long time.
+
+![Three pairs of photos, November 23 on the left and December 31, 2026 on the right. Row 1: a raised metal lid in a brick sidewalk with missing bricks around it, the same in both. Row 2: a yellow bumpy warning strip with a long hole and a torn edge, the same in both. Row 3: a temporary asphalt path, with plastic posts beside traffic in November and concrete blocks in December.](updates/MGH_area_before_after_2026-12-31.jpg)
+
+*Frames from the walk videos. Blurred patches come from automatic face blurring; no faces are shown.*
+
+*This update was prepared with AI help (Claude Opus 5.6, model claude-opus-5-6, Anthropic) from the walk videos and my own narration.*
+
 ## Behavior items (seen again or not)
 
 | Item | Result |
