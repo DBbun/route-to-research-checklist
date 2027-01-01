@@ -1,5 +1,7 @@
 # A crack on a shared path (Boston Esplanade, 2026)
 
+**Accessible PDF:** [Case_Note_Esplanade_Crack.pdf](Case_Note_Esplanade_Crack.pdf) ([Word](Case_Note_Esplanade_Crack.docx)).
+
 ![A wide crack running across an asphalt walking and bike path, with grass growing in it and one side slightly raised. An electric skateboard rests on the path for scale. Behind it are a lawn, the Charles River and the Cambridge skyline.](esplanade_crack_2026-06-01.jpg)
 
 *The crack on June 1, 2026. Photo by the author.*
@@ -20,7 +22,7 @@ The path is managed by the Massachusetts Department of Conservation and Recreati
 
 I walked back to the spot on November 19. The crack is still there and has not been repaired: same shape, same raised edge, with grass growing in the gap. The view across the river matches the June 1 photo.
 
-It is not the only one. Walking east from it toward the Lagoon, a crack of the same kind crosses the path from the grass edge every few metres. Some further east are wider and more broken, with loose pieces of asphalt.
+It is not the only one. Walking east from it toward the Lagoon, a crack of the same kind crosses the path from the grass edge every few yards. Some further east are wider and more broken, with loose pieces of asphalt.
 
 ![A long crack splitting the path lengthwise, filled with pine needles, with broken pieces of asphalt at the grass edge. A shoe placed beside the crack gives a sense of scale.](esplanade_crack_nearby_shoe_2026-11-19.jpg)
 
@@ -29,7 +31,5 @@ It is not the only one. Walking east from it toward the Lagoon, a crack of the s
 I did not have a tape measure. Judging from the shoe, the widest gaps look about 1.5 to 2.5 inches wide; that is an estimate, not a measurement. That is wide enough for a cane tip or a small front wheel to drop in, and this one runs along the direction of travel, so a wheel can follow it.
 
 Why this matters for research, even though this path is not a route to a study site: people judge a trip by what they meet on the way. Someone who uses a wheelchair or a cane and finds the same cracks unrepaired month after month on a weekend outing may become more cautious about every trip, including an optional visit to a research study. Barriers that stay in place teach people to stay home. The [re-check reports](../reports/README.md) in this project look at the same question on routes to care sites: whether reported problems get fixed.
-
-Measurements with a tape will be added if I return with one.
 
 This note is part of the [Route to Research](../README.md) project. Corrections are welcome: uri.kartoun@dbbun.com

@@ -1,5 +1,7 @@
 # How to do a narrated route walk
 
+**Accessible PDF, version 1.1:** [Route_Walk_Method_Guide.pdf](Route_Walk_Method_Guide.pdf) ([Word](Route_Walk_Method_Guide.docx)).
+
 This is the method behind the pilot reports in [`../reports/`](../reports/). One person can do it with a smartphone in about 1–2 hours of walking, plus time to write it up.
 
 ## 1. Plan the route

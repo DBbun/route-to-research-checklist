@@ -1,5 +1,7 @@
 # Pilot walk reports (October–November 2026)
 
+**All 13 reports in one list, accessible PDF with a direct download link for each:** [Walk_Reports_List.pdf](Walk_Reports_List.pdf) ([Word](Walk_Reports_List.docx)).
+
 | Report | Site | Walked |
 |---|---|---|
 | [Pilot report 1](North_Cambridge_Walk_Report_2026-10-03.pdf) | North Cambridge neighborhood sidewalks (Massachusetts Ave, Shea Rd) | 2026-10-03 |

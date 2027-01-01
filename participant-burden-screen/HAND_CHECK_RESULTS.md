@@ -49,7 +49,7 @@ Sample 1 against the v1 patterns, for the record: remote 19/28 (9 missed), exert
 - **Exercise as the treatment, ME/CFS:** 8 studies tagged ME/CFS include an exercise-based treatment. One names graded exercise therapy outright (NCT05534997, post-COVID fatigue, 2022). Two describe activity that increases step by step (NCT06978582, NCT05967052). One is about lymphoma survivors with chronic fatigue, not ME/CFS. NICE NG206 (rec 1.11.14) says not to offer graded exercise therapy for ME/CFS. **Read each of these records before quoting.**
 - These are keyword figures. Use them as "about", next to the hand-check figures, and never as "X% of trials don't offer...".
 
-## Wording for the entry (draft)
-"In a keyword screen of 831 registered ME/CFS, Long COVID and Lyme studies, checked by hand on 58 randomly chosen records, about half required every step in person, and about 1 in 10 clearly allowed full participation from home. About a quarter included an exercise or standing test, and a few excluded people who cannot walk. None of the hand-read records described flexible rescheduling or rest breaks."
+## Summary in one paragraph
+"In a keyword screen of 831 registered ME/CFS, Long COVID and Lyme studies, checked by an AI model reading 58 randomly chosen records in full, about half required every step in person, and about 1 in 10 clearly allowed full participation from home. About a quarter included an exercise or standing test, and a few excluded people who cannot walk. None of the 58 records described flexible rescheduling or rest breaks."
 
 Limits to state: registry records are short and may leave out remote options that the full protocol includes; an AI model (Claude, claude-opus-5-5) coded both samples, with no person and no second reader; the samples are small (58 studies).
