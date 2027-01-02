@@ -51,3 +51,6 @@ New companion to checklist v3.1 in [`ideas-elsewhere/`](ideas-elsewhere/): 14 ro
 
 ## Release 1.3.3 (2027-01-01): accessible PDFs of four web pages
 The method guide, the themes and change log, the list of the 13 walk reports and the Esplanade case note are now also tagged PDFs, with direct download links to the files they name. The themes PDF shows where each theme is in checklist version 3.1; the older page still said "Under review" for themes that version 3.1 had added. The list of reports says which planned re-check was not done. Plans that were finished or dropped were taken out of the web pages. The method guide adds one step: find out who owns a problem before reporting it. No change to the checklist, the reports or the tally numbers. The notes of the participant-burden screen now say that an AI model, not a person, read the sampled records.
+
+## Release 1.3.4 (2027-01-02): document titles tagged as headings
+In the 13 walk reports, the list of reports, the method guide, the themes, the case note and "Ideas in use elsewhere", the document title is now tagged as the main heading and the sections one level below it, so a screen reader announces them in order. The links between these PDFs now point to this release. No other change to the text of the reports, the checklist or the tally numbers.
